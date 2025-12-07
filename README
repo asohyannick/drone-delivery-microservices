@@ -1,0 +1,149 @@
+🚁 Drone Delivery Microservices Platform
+Built with Spring Boot, MySQL, PostgreSQL, Spring Cloud, JWT, and Docker
+
+Welcome to the Drone Delivery Microservices Platform — a modern, distributed, cloud-ready backend for managing autonomous drone deliveries.
+This application supports scheduling, route optimization, drone fleet management, package tracking, geofencing, dispatch operations, and real-time updates across multiple microservices.
+
+It is engineered using Spring Boot Microservices, with MySQL & PostgreSQL providing polyglot persistence and Docker enabling containerized deployments.
+
+👨‍💻 Developer Profile
+
+👋 Author: Asoh Yannick
+💼 Role: Java Backend Developer
+🧠 Expertise:
+
+Core Java • Spring Boot • Spring Cloud • REST API Architecture
+
+Microservices • Distributed Systems • Event-Driven Architecture
+
+MySQL • PostgreSQL • Docker • JPA/Hibernate
+
+Spring Security • JWT Authentication
+
+Clean Architecture • Domain-Driven Design • CI/CD Automation
+
+“I design and build secure, scalable, cloud-native backend systems that power next-generation digital solutions.”
+
+🏗️ Project Overview
+
+The Drone Delivery Microservices Platform is designed to support autonomous last-mile delivery operations.
+It handles drones, packages, delivery routes, dispatch workflows, and live tracking — all through independently deployable microservices.
+
+This system is ideal for:
+
+Logistics companies
+
+Smart city operations
+
+E-commerce drone delivery
+
+Autonomous delivery systems research
+
+🔧 Microservices Architecture
+Service	Responsibilities	Database
+Auth Service	Authentication, JWT, RBAC	PostgreSQL
+Drone Service	Register drones, status, capabilities	MySQL
+Package Service	Package details, weight, classifications	PostgreSQL
+Delivery Service	Delivery assignment, tracking, dispatching	MySQL
+Route Optimization Service	Calculating optimal paths, geofencing	PostgreSQL
+Fleet Management Service	Drone performance, maintenance logs	MySQL
+Telemetry Service	Real-time drone GPS, altitude, battery data	PostgreSQL
+Notification Service	SMS/Email notifications for deliveries	MySQL
+Billing Service	Delivery fees, invoices, transactions	PostgreSQL
+Reporting Service	Analytics, metrics, delivery times	PostgreSQL
+API Gateway	Routing, rate limiting, entry point	—
+Config Server	Centralized configurations	—
+Discovery Server (Eureka)	Service registry & discovery	—
+🌟 Key Drone Delivery Features
+Status	Feature
+🟩 JWT Authentication & Role-Based Access Control
+🟩 Drone Registration & Fleet Management
+🟩 Dynamic Delivery Assignment & Dispatch
+🟩 Real-Time Telemetry (GPS, Speed, Battery, Altitude)
+🟩 Package Management & Weight Validation
+🟩 Route Optimization & Geofencing Logic
+🟩 Maintenance Scheduling & Drone Health Monitoring
+🟩 Customer Notifications & Delivery Updates
+🟩 Delivery Billing & Fleet Performance Analytics
+🟩 Distributed System with Gateway, Config Server & Discovery
+
+🟩 Each module includes validation, logging, and secure API boundaries.
+
+⚙️ Technology Stack
+Layer	Technology
+Backend Framework	Spring Boot
+Microservices Framework	Spring Cloud (Eureka, Gateway, Config)
+Databases	MySQL + PostgreSQL
+Security	Spring Security + JWT
+Messaging (Optional)	Kafka / RabbitMQ
+Containerization	Docker / Docker Compose
+Documentation	Swagger / OpenAPI
+Build Tool	Maven
+Testing	JUnit • Mockito
+📘 API Gateway Routing Summary
+Category	Example Endpoint	Description
+Auth	/api/auth/login	Authentication & JWT issuance
+Drones	/api/drones/{id}	Drone fleet operations
+Packages	/api/packages	Package data & classifications
+Delivery	/api/deliveries/assign	Assign drones to deliveries
+Telemetry	/api/telemetry/{droneId}	Real-time drone location & health
+Routes	/api/routes/compute	Optimal delivery path calculation
+Billing	/api/billing/invoice	Delivery charges & transactions
+Reports	/api/reports/fleet	Performance dashboards
+🐳 Running the Platform with Docker
+# Clone the repository
+git clone https://github.com/asohyannick/drone-delivery-microservices
+cd drone-delivery-microservices
+
+# Build & start all services
+docker-compose up --build
+
+
+Each microservice includes:
+
+Dedicated Dockerfile
+
+Its own PostgreSQL or MySQL database
+
+Independent port & configuration
+
+🧩 Contribution Guide
+
+Your contributions are welcome!
+
+To contribute:
+
+Fork the repository
+
+Create a feature branch
+
+Write clean, maintainable, well-tested code
+
+Submit a PR
+
+💡 Together, we can enhance autonomous delivery innovation.
+
+📫 Contact
+
+Email: asohyannick.dev@gmail.com
+
+GitHub: https://github.com/asohyannick
+
+LinkedIn: https://linkedin.com/in/asohyannick
+
+🟩 Project Status
+
+✔ Core drone & delivery services fully implemented
+✔ Polyglot persistence with MySQL/PostgreSQL optimized
+✔ Secure API + JWT authentication included
+🚀 Upcoming Enhancements:
+
+Real-time video streaming integration
+
+Drone-to-drone communication logic
+
+AI-based delivery route prediction
+
+Advanced geofencing and no-fly zone engine
+
+© 2025 Asoh Yannick — Java Backend Developer
